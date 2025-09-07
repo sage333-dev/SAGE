@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAGE - Smart Tools for Smarter Living</title>
+  <meta name="description" content="Discover smart tools, digital products, and online solutions handpicked to help you work smarter, earn online, and upgrade your lifestyle.">
+  <meta name="keywords" content="affiliate marketing, smart gadgets, online tools, productivity apps, earn online">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      margin: 10px;
+      border-radius: 25px;
+      background: #00c6ff;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0072ff;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    section h2 {
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+    }
+    footer {
+      background: #111;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #00c6ff;
+      text-decoration: none;
+      margin: 0 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SAGE</h1>
+    <p>Smart Tools. Smarter Living.</p>
+    <a href="#products" class="btn">Explore My Picks</a>
+  </header>
+
+  <section id="why">
+    <h2>Why SAGE?</h2>
+    <p>At SAGE, we believe in clarity, honesty, and results. Every product we recommend is carefully researched and handpicked to help you work smarter, earn online, and upgrade your lifestyle.</p>
+  </section>
+
+  <section id="products">
+    <h2>Top Recommendations</h2>
+    <p>💡 Example Product 1 – <a href="#" class="btn">Buy Now</a></p>
+    <p>⚡ Example Product 2 – <a href="#" class="btn">Try Now</a></p>
+    <p>🚀 Example Product 3 – <a href="#" class="btn">Learn More</a></p>
+  </section>
+
+  <footer>
+    <p>Join the SAGE community. The future belongs to the smart, adaptive, and informed.</p>
+    <p>
+      <a href="#">Instagram</a> | 
+      <a href="#">TikTok</a> | 
+      <a href="#">WhatsApp</a>
+    </p>
+  </footer>
+</body>
+</html>
